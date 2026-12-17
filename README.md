@@ -1,4 +1,4 @@
-[![](https://i.imgur.com/E8Kj69Y.png)](https://kernc.github.io/backtesting.py/)
+[![](https://i.imgur.com/E8Kj69Y.png)](https://tanmayvarshney-code.github.io/Strategy-Backesting/)
 
 Backtesting.py
 ==============
@@ -9,15 +9,15 @@ Backtesting.py
 [![PyPI downloads](https://img.shields.io/pypi/dd/backtesting.svg?style=for-the-badge&label=D/L&color=skyblue)](https://pypistats.org/packages/backtesting)
 [![Total downloads](https://img.shields.io/pepy/dt/backtesting?style=for-the-badge&label=%E2%88%91&color=skyblue)](https://pypistats.org/packages/backtesting)
 [![Stars](https://img.shields.io/github/stars/tanmayvarshney-code/Strategy-Backesting?color=silver&style=for-the-badge&label=%e2%ad%90)](https://github.com/tanmayvarshney-code/Strategy-Backesting)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/kernc?color=pink&style=for-the-badge&label=%E2%99%A5)](https://github.com/sponsors/kernc)
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/tanmayvarshney-code?color=pink&style=for-the-badge&label=%E2%99%A5)](https://github.com/sponsors/tanmayvarshney-code)
 
 Backtest trading strategies with Python.
 
 This fork is maintained by [Tanmay Varshney](https://github.com/tanmayvarshney-code).
 
-[**Project website**](https://kernc.github.io/backtesting.py) + [Documentation] &nbsp;&nbsp;|&nbsp; [YouTube]
+[**Project website**](https://tanmayvarshney-code.github.io/Strategy-Backesting/) + [Documentation] &nbsp;&nbsp;|&nbsp; [YouTube]
 
-[Documentation]: https://kernc.github.io/backtesting.py/doc/backtesting/
+[Documentation]: https://tanmayvarshney-code.github.io/Strategy-Backesting/doc/backtesting/
 [YouTube]: https://www.youtube.com/results?q=%22backtesting.py%22
 
 Installation
@@ -97,24 +97,24 @@ _equity_curve                          Equ...
 _trades                       Size  EntryB...
 dtype: object
 ```
-[![plot of trading simulation](https://i.imgur.com/xRFNHfg.png)](https://kernc.github.io/backtesting.py/#example)
+[![plot of trading simulation](https://i.imgur.com/xRFNHfg.png)](https://tanmayvarshney-code.github.io/Strategy-Backesting/#example)
 
 Find more usage examples in the [documentation].
 
 
 Features
 --------
-* Simple, [well-documented API](https://kernc.github.io/backtesting.py/doc/backtesting/backtesting.html)
+* Simple, [well-documented API](https://tanmayvarshney-code.github.io/Strategy-Backesting/doc/backtesting/backtesting.html)
 * Blazing fast execution
-* Built-in [optimizer](https://kernc.github.io/backtesting.py/doc/examples/Quick%20Start%20User%20Guide.html#Optimization)
+* Built-in [optimizer](https://tanmayvarshney-code.github.io/Strategy-Backesting/doc/examples/Quick%20Start%20User%20Guide.html#Optimization)
   based on [SAMBO](https://sambo-optimization.github.io)
-* [Library of composable base strategies](https://kernc.github.io/backtesting.py/doc/examples/Strategies%20Library.html)
+* [Library of composable base strategies](https://tanmayvarshney-code.github.io/Strategy-Backesting/doc/examples/Strategies%20Library.html)
   and related utilities
 * Indicator-library-agnostic (BYO)
 * Supports _any_ financial instrument with OHLC(V) candlestick data
-* [Detailed trade results](https://kernc.github.io/backtesting.py/doc/examples/Quick%20Start%20User%20Guide.html#Trade-data)
+* [Detailed trade results](https://tanmayvarshney-code.github.io/Strategy-Backesting/doc/examples/Quick%20Start%20User%20Guide.html#Trade-data)
   provided as simple Series/DataFrame objects
-* [Interactive visualizations](https://kernc.github.io/backtesting.py/#example)
+* [Interactive visualizations](https://tanmayvarshney-code.github.io/Strategy-Backesting/#example)
 
 ![xkcd.com/1570](https://imgs.xkcd.com/comics/engineer_syllogism.png)
 
