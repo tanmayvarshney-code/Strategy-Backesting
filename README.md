@@ -2,16 +2,18 @@
 
 Backtesting.py
 ==============
-[![Build Status](https://img.shields.io/github/actions/workflow/status/kernc/backtesting.py/ci.yml?branch=master&style=for-the-badge)](https://github.com/kernc/backtesting.py/actions)
-[![Code Coverage](https://img.shields.io/codecov/c/gh/kernc/backtesting.py.svg?style=for-the-badge&label=Covr)](https://codecov.io/gh/kernc/backtesting.py)
-[![Source lines of code](https://img.shields.io/endpoint?url=https%3A%2F%2Fghloc.vercel.app%2Fapi%2Fkernc%2Fbacktesting.py%2Fbadge?filter=.py%26format=human&style=for-the-badge&label=SLOC&color=skyblue)](https://ghloc.vercel.app/kernc/backtesting.py)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/tanmayvarshney-code/Strategy-Backesting/ci.yml?branch=main&style=for-the-badge)](https://github.com/tanmayvarshney-code/Strategy-Backesting/actions)
+[![Code Coverage](https://img.shields.io/codecov/c/gh/tanmayvarshney-code/Strategy-Backesting.svg?style=for-the-badge&label=Covr)](https://codecov.io/gh/tanmayvarshney-code/Strategy-Backesting)
+[![Source lines of code](https://img.shields.io/endpoint?url=https%3A%2F%2Fghloc.vercel.app%2Fapi%2Ftanmayvarshney-code%2FStrategy-Backesting%2Fbadge?filter=.py%26format=human&style=for-the-badge&label=SLOC&color=skyblue)](https://ghloc.vercel.app/tanmayvarshney-code/Strategy-Backesting)
 [![Backtesting on PyPI](https://img.shields.io/pypi/v/backtesting.svg?color=blue&style=for-the-badge)](https://pypi.org/project/backtesting)
 [![PyPI downloads](https://img.shields.io/pypi/dd/backtesting.svg?style=for-the-badge&label=D/L&color=skyblue)](https://pypistats.org/packages/backtesting)
 [![Total downloads](https://img.shields.io/pepy/dt/backtesting?style=for-the-badge&label=%E2%88%91&color=skyblue)](https://pypistats.org/packages/backtesting)
-[![Stars](https://img.shields.io/github/stars/kernc/backtesting.py?color=silver&style=for-the-badge&label=%e2%ad%90)](https://github.com/kernc/backtesting.py)
+[![Stars](https://img.shields.io/github/stars/tanmayvarshney-code/Strategy-Backesting?color=silver&style=for-the-badge&label=%e2%ad%90)](https://github.com/tanmayvarshney-code/Strategy-Backesting)
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/kernc?color=pink&style=for-the-badge&label=%E2%99%A5)](https://github.com/sponsors/kernc)
 
 Backtest trading strategies with Python.
+
+This fork is maintained by [Tanmay Varshney](https://github.com/tanmayvarshney-code).
 
 [**Project website**](https://kernc.github.io/backtesting.py) + [Documentation] &nbsp;&nbsp;|&nbsp; [YouTube]
 
@@ -25,7 +27,7 @@ Installation
 
 Or if you prefer the bleeding edge:
 
-    $ pip install git+https://github.com/kernc/backtesting.py
+    $ pip install git+https://github.com/tanmayvarshney-code/Strategy-Backesting
 
 
 Usage
@@ -120,7 +122,7 @@ Features
 Bugs
 ----
 Before reporting bugs or posting to the
-[discussion board](https://github.com/kernc/backtesting.py/discussions),
+[discussion board](https://github.com/tanmayvarshney-code/Strategy-Backesting/discussions),
 please read [contributing guidelines](CONTRIBUTING.md), particularly the section
 about crafting useful bug reports and ```` ``` ````-fencing your code.
 The maintainers thank you!
@@ -131,4 +133,4 @@ Alternatives
 See [alternatives.md] for a list of alternative Python
 backtesting frameworks and related packages.
 
-[alternatives.md]: https://github.com/kernc/backtesting.py/blob/master/doc/alternatives.md
+[alternatives.md]: https://github.com/tanmayvarshney-code/Strategy-Backesting/blob/main/doc/alternatives.md
